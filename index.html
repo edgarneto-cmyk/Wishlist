@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wishlist</title>
+  <meta name="description" content="Minha lista de desejos e sugestões de presentes.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Lista de presentes</p>
+      <h1 id="titulo">Wishlist</h1>
+      <p id="subtitulo" class="sub"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toolbar" aria-label="Filtros">
+      <input id="busca" type="search" placeholder="Buscar item..." aria-label="Buscar item">
+      <select id="ordem" aria-label="Ordenar">
+        <option value="prioridade">Mais desejados primeiro</option>
+        <option value="menor">Menor preço</option>
+        <option value="maior">Maior preço</option>
+        <option value="recentes">Adicionados por último</option>
+      </select>
+    </section>
+    <div id="chips" class="chips" role="group" aria-label="Categorias"></div>
+
+    <p id="contagem" class="count"></p>
+    <section id="grid" class="grid"></section>
+    <p id="vazio" class="empty" hidden>Nenhum item encontrado.</p>
+
+    <!-- Painel do dono: só aparece com #admin no endereço -->
+    <section id="admin" class="admin" hidden>
+      <h2>Modo admin</h2>
+      <p class="hint">
+        Suas alterações ficam salvas só neste navegador, como rascunho. Para publicar, clique em
+        "Baixar produtos.js" e substitua o arquivo no seu site. Ninguém além de você consegue alterar a lista pública.
+      </p>
+
+      <div class="row two">
+        <label>Título do site <input id="a-titulo"></label>
+        <label>Subtítulo <input id="a-subtitulo"></label>
+      </div>
+
+      <form id="form" autocomplete="off">
+        <h3 id="form-titulo">Adicionar produto</h3>
+        <label>Link do produto
+          <div class="inline">
+            <input id="f-url" type="url" placeholder="https://..." required>
+            <button type="button" id="btn-auto" class="ghost">Preencher automático</button>
+          </div>
+        </label>
+        <p id="auto-msg" class="hint small"></p>
+        <div class="row two">
+          <label>Nome <input id="f-nome" required></label>
+          <label>Link da imagem (opcional) <input id="f-imagem" type="url" placeholder="https://..."></label>
+        </div>
+        <div class="row three">
+          <label>Preço (R$) <input id="f-preco" inputmode="decimal" placeholder="199,90"></label>
+          <label>Categoria <input id="f-categoria" list="cats" placeholder="Ex.: Tecnologia"></label>
+          <label>Prioridade
+            <select id="f-prioridade">
+              <option value="3">Quero muito</option>
+              <option value="2" selected>Quero</option>
+              <option value="1">Seria legal</option>
+            </select>
+          </label>
+        </div>
+        <datalist id="cats"></datalist>
+        <label>Observação (tamanho, cor, modelo...) <input id="f-nota"></label>
+        <label class="check"><input id="f-ganhou" type="checkbox"> Já ganhei este item</label>
+        <div class="actions">
+          <button type="submit" id="btn-salvar">Adicionar</button>
+          <button type="button" id="btn-cancelar" class="ghost" hidden>Cancelar edição</button>
+        </div>
+      </form>
+
+      <h3>Seus itens</h3>
+      <ul id="lista-admin" class="admin-list"></ul>
+
+      <div class="actions">
+        <button type="button" id="btn-baixar">Baixar produtos.js</button>
+        <button type="button" id="btn-copiar" class="ghost">Copiar código</button>
+        <button type="button" id="btn-descartar" class="ghost danger">Descartar rascunho</button>
+      </div>
+      <p id="admin-msg" class="hint small"></p>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <span>Feito com carinho</span>
+    <a href="#admin" id="link-admin" class="adm-link">admin</a>
+  </footer>
+
+  <script src="produtos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
