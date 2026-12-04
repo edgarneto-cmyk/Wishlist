@@ -90,6 +90,50 @@ window.WISHLIST = {
       "prioridade": 2,
       "nota": "",
       "ganhou": false
+    },
+    {
+      "id": "b0951086-39c7-48d3-a824-70377bd3087e",
+      "nome": "CAMISA SQUADRA 25 - ACADEMIA",
+      "url": "https://www.adidas.com.br/camisa-squadra-25/JG5826.html",
+      "imagem": "",
+      "preco": 129.99,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "f3db50d0-c4b4-41a2-92ae-88fe874124df",
+      "nome": "Camisa Manga Longa Regular Xadrez Maquineta Soft Off White",
+      "url": "https://www.aramis.com.br/produto/camisa-manga-longa-regular-xadrez-maquineta-soft-off-white-166952",
+      "imagem": "https://aramis.fbitsstatic.net/img/p/camisa-manga-longa-regular-xadrez-maquineta-soft-off-white-166952/434846-5.jpg?w=1200&v=202609121004",
+      "preco": 199.9,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "03dc4b3d-a0e4-4676-8af8-3cbfa96b6b3c",
+      "nome": "Camiseta Manga Curta Básica Comfort+ Preto | Aramis",
+      "url": "https://www.aramis.com.br/produto/camiseta-manga-curta-basica-comfort-preto-161004",
+      "imagem": "https://aramis.fbitsstatic.net/img/p/camiseta-manga-curta-basica-comfort-preto-161004/405306-13.jpg?w=1200&v=202610191221",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "f761a96b-dcdb-46ee-9f04-70f497e5d318",
+      "nome": "Camiseta Manga Curta Básica Azul Claro | Aramis",
+      "url": "https://www.aramis.com.br/produto/camiseta-manga-curta-basica-azul-claro-172988",
+      "imagem": "https://aramis.fbitsstatic.net/img/p/camiseta-manga-curta-basica-azul-claro-172988/469597-6.jpg?w=1200&v=202609120104",
+      "preco": 199.9,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
     }
   ]
 };
