@@ -134,6 +134,72 @@ window.WISHLIST = {
       "prioridade": 2,
       "nota": "",
       "ganhou": false
+    },
+    {
+      "id": "18254728-f2ef-4c87-b8d8-0436a22cb43b",
+      "nome": "Camisa",
+      "url": "https://img.lojasrenner.com.br/item/560914935/original/12.jpg",
+      "imagem": "https://img.lojasrenner.com.br/item/560914935/original/12.jpg",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "c9ae21d0-8e97-4093-b247-ff265e49c463",
+      "nome": "image (1920×2720)",
+      "url": "https://www.hering.com.br/_next/image?url=https%3A%2F%2Fhering.vtexassets.com%2Farquivos%2Fids%2F7424469%2F3MDF-N10EN-C1.jpg%3Fv%3D639319258618930000&w=1280&q=75",
+      "imagem": "https://www.hering.com.br/_next/image?url=https%3A%2F%2Fhering.vtexassets.com%2Farquivos%2Fids%2F7424469%2F3MDF-N10EN-C1.jpg%3Fv%3D639319258618930000&w=1280&q=75",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "d4070416-fb1f-42db-b0e7-56c0c1186821",
+      "nome": "Antifrágil (Nova edição): Coisas que se beneficiam com o caos",
+      "url": "https://a.co/d/02ptANfT",
+      "imagem": "https://m.media-amazon.com/images/I/8119xmkJ3IL._SL1500_.jpg",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "30cfa17b-c69b-44d9-a2d9-c3e1c344757f",
+      "nome": "Kit 3 Caneca De Canudo Copo Com Tampa Coloridas Vedacao 450ml Canudos De Plastico Estilo Mason Jar",
+      "url": "https://a.co/d/0hLeNRxh",
+      "imagem": "https://m.media-amazon.com/images/I/81GafMmS1fL._AC_SL1254_.jpg",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "26625ed6-d562-4f19-bdb0-bc2401600c52",
+      "nome": "Camisa treino adidas",
+      "url": "https://www.adidas.com.br/camiseta-em-malha-simples-logotipo-essentials-grande/LC8740.html",
+      "imagem": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/083372f9071b42eeae230b5f7a4ee568_9366/CAMISETA_EM_MALHA_SIMPLES_LOGOTIPO_ESSENTIALS_GRANDE_Preto_LC8740_01_laydown.jpg",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
+    },
+    {
+      "id": "39a5682a-f4bf-4429-bb07-14a31930d29c",
+      "nome": "Camisa treino adidas",
+      "url": "https://www.adidas.com.br/camiseta-malha-simples-essentials-tres-listras/JW1949.html",
+      "imagem": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/28189be861f74e93986e405427259f8e_9366/Camiseta_Malha_Simples_Essentials_Tres_Listras_Preto_JW1949_01_laydown.jpg",
+      "preco": 0,
+      "categoria": "",
+      "prioridade": 2,
+      "nota": "",
+      "ganhou": false
     }
   ]
 };
