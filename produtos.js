@@ -95,7 +95,7 @@ window.WISHLIST = {
       "id": "b0951086-39c7-48d3-a824-70377bd3087e",
       "nome": "CAMISA SQUADRA 25 - ACADEMIA",
       "url": "https://www.adidas.com.br/camisa-squadra-25/JG5826.html",
-      "imagem": "",
+      "imagem": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/30bd05f7334d4588a4474216d692d4cf_9366/Camisa_Squadra_25_Azul_JG5826_01_laydown.jpg",
       "preco": 129.99,
       "categoria": "",
       "prioridade": 2,
